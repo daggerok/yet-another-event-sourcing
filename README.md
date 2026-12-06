@@ -1,4 +1,16 @@
 # Yet another EventSourced CQRS DDD app [![Build Status](https://travis-ci.org/daggerok/yet-another-event-sourcing.svg?branch=master)](https://travis-ci.org/daggerok/yet-another-event-sourcing)
+## Build and run
+
+Requires JDK 8 (Kotlin, Spring Boot 2.x era; built and tested on Zulu 8); the Maven wrapper is included, no local Maven needed. The tests need no database.
+
+```bash
+export JAVA_HOME=$(/usr/libexec/java_home -v 1.8)   # macOS; on Linux point it to any JDK 8
+./mvnw -B package                                   # build and run the tests
+java -jar target/*.jar                              # run on http://localhost:8080, requests in integration-tests.http
+```
+
+CI: GitHub Actions, [ci.yml](.github/workflows/ci.yml), builds with JDK 8.
+
 
 links:
 
