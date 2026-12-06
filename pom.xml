@@ -20,7 +20,7 @@
         <java.version>1.8</java.version>
         <vavr.version>0.10.2</vavr.version>
         <kotlin.version>1.3.50</kotlin.version>
-        <assertj.version>3.13.2</assertj.version>
+        <assertj.version>3.27.7</assertj.version>
         <experimentalCoroutines>enable</experimentalCoroutines>
         <kotlin.compiler.incremental>true</kotlin.compiler.incremental>
         <maven-compiler-plugin.version>3.8.1</maven-compiler-plugin.version>
